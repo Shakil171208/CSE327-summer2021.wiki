@@ -21,13 +21,13 @@ Submitted to Md. Mushque Anwar (MMA1)
 # Revision History   
 
 
-| Revision | Date       | Author(s)        | Description                                                                                                |
-|----------|------------|------------------|------------------------------------------------------------------------------------------------------------|
-| 1        | 06-07-2021 | S.Iqbal          | Chapter 1 -  Purpose, Intended Audience,  Intended Use, Product Scope, Risk Definition                     |
-| 2        | 06-07-2021 | M.A.Mohona       | Chapter 2 - User Classes and Characteristics,  User Needs,Operating Environment, Constraints,  Assumptions |
-| 3        | 06-07-2021 | S.Ahmed & D.Saha | Chapter 3 – Functional Requirements                                                                        |
-| 4        | 06-07-2021 | S.H.Raihan       | Chapter 3 - Non Functional Requirements                                                                    |
-| 5        | 09-07-2021 |                  | Final Version                                                                                              |
+| Revision | Date       | Author(s)       | Description                                                                                             |
+|----------|------------|-----------------|---------------------------------------------------------------------------------------------------------|
+| 1        | 06-07-2021 | S.Iqbal         | Chapter1 - Purpose, Intended Audience, Intended Use, Product Scope, Risk Definition                     |
+| 2        | 06-07-2021 | M.A.Mohona      | Chapter2 - User Classes and Characteristics, User Needs, Operating Environment, Constraints, Assumptions|
+| 3        | 06-07-2021 | S.Ahmed & D.Saha| Chapter3 – Functional Requirements                                                                      |
+| 4        | 06-07-2021 | S.H.Raihan      | Chapter3 - Non Functional Requirements                                                                  |
+| 5        | 09-07-2021 |                 | Final Version                                                                                           |
 
 
 ***
