@@ -1,1 +1,1 @@
-Welcome to the CSE327-summer2021 wiki!
+Welcome to the Online_Voting_System_application wiki!
