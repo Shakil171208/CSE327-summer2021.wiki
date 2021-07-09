@@ -436,16 +436,12 @@ the website to keep the users logged in.
 # A Appendix    
 ## Glossary    
     
-**SRS:** A software requirements specication (SRS) is a description of a soft-
-ware system to be developed. The software requirements specification lays out
-functional and non-functional requirements and it may include a set of use cases
-that describe user interactions that the software must provide to the user for
-perfect interaction.   
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.   
 
 **NID:** The National Identity Card (NID) is a compulsory identity document
 issued to every Bangladeshi citizen upon turning 18 years of age. The NID is
 a government-issued photo ID just like the Bangladeshi Driver's license, which
-is also a bio-metric, microchip embedded, smart identity card. The NID is
+is also a biometric, microchip embedded, smart identity card. The NID is
 required by Bangladeshi citizens for multiple essential public services, such as
 obtaining utility connections, as well as private services, such as opening bank
 accounts, in Bangladesh.    
