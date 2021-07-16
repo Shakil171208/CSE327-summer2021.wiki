@@ -11,7 +11,8 @@ Follow the steps shown in the YouTube Video below to have an idea about how to g
 #### Source Code Documentation Example:    
 ###### Source Code:   
 ![Source code for JS in VS code](https://code.visualstudio.com/assets/docs/languages/javascript/overview.png)   
-###### HTML Documentation:    
-![HTML](https://drive.google.com/file/d/1nZGhhRSpsVOGscA14zimzHfe7QsckzlA/view?usp=sharing)
+###### HTML Documentation:   
+![HTML Source Code](https://photos.smugmug.com/photos/i-XpjV3Dw/0/c072b420/d39WNKn9mDh7CSmxNZVCvrT3DZLBvPGTr4VT7cwNB-1626557382-O/i-XpjV3Dw.png)    
+![HTML](https://photos.smugmug.com/photos/i-KFjNd7H/0/3cabf372/X2/i-KFjNd7H-X2.png)
   
    
