@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Finfonosity.net%2F2020%2F04%2F17%2Fsearch-in-html-table-javascript%2F&psig=AOvVaw34IkbqurOvuEgbTYlBe3KP&ust=1626517875439000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMCL_bSx5_ECFQAAAAAdAAAAABAJ)
+[HTML documentation](https://documenterdocs.revaxarts.com/doc_bb1065b10d5aa1f07fe25de9a40b6a97/)
