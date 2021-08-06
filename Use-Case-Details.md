@@ -201,7 +201,7 @@ Precondition:
 2. Admin has to have devices to operate these actions.   
 3. Has to be logged in to act on this feature.   
 
-Title: Generate ID and password
+### Title: Generate ID and password
     
 Actor: Admin    
     
