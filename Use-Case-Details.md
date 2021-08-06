@@ -1,5 +1,129 @@
-## Use Case Details   
-#### Title: Candidate Panel   
+## Use Case Details
+
+### Title: Voter panel    
+
+Actor: Voter    
+
+Scenario:    
+
+1. This use case lists the candidates and resolutions available in the current election.    
+2. This use case collects the voter's ballot and sends them to the central receiving authority.    
+3. This use case displays the voter's ballot to them for confirmation prior to them being officially cast.    
+4. This use case processes the voter's identification and authorizes them to vote in the current election.    
+5. This use case records a voter's selection for an individual race or resolution.    
+6. This use case displays the voter's ballot to them as recorded locally and as recorded by the central voting authority.    
+7. This use case allows an Election Official to enter the list of registered voters for an election.    
+8. This use case displays the election results to the election official.    
+
+Exception:     
+
+1. Too many servers request is not controllable for the server.    
+2. Too many voters at the same time can cause server traffic.    
+3. voter Input error.    
+
+Precondition:     
+
+1. The voter has identified themself.   
+2. The voter has reviewed and accepted their selections.    
+3. The voter has completed their election selections.    
+4. The voting system has been properly initialized.    
+5. The voter has selected an election in which to vote.    
+6. The votes have been received without error by the reviewing authority.    
+7. The voting system has been properly initialized.    
+8. At least one voter has voted in the election.    
+
+Postcondition:    
+
+1. The possible voting options are displayed.   
+2. The votes have been confirmed by the central receiving authority.    
+3. The voter indicates that these votes are the ones they wish to submit.   
+4. The voter has been confirmed to be eligible to vote.   
+5. The voter has made a valid selection in an election.   
+6. The voter confirms that the votes have been properly received.   
+7. The voter has been confirmed to be eligible to vote.   
+8. A summary of the current results is displayed.   
+
+### Title: Ask Question/Question Reply     
+
+Actors: Voter and Candidate    
+
+Scenario:     
+
+1. This use case Voter asks a question about the candidate.    
+2. This use case Candidate read and reply to the following question.    
+3. This use case voters can view questions/answers by clicking the Question/Answer link.    
+4. This use case candidate also replies their answer through the link.    
+5. This use case voter can also read their question answer by pressing the link below.    
+
+Exception:        
+
+4. Too many servers request is not controllable for the server.    
+5. Too many voters at the same time can cause server traffic.    
+6. voter Input error.       
+
+Precondition:    
+
+1. The voter has the opportunity to ask themselves a question.   
+2. The voter has identified themself.   
+3. The voter has reviewed and accepted their selections.   
+4. The candidate feels free to answer their question.    
+
+Postcondition:   
+
+1. The voter indicates that these votes are the ones they wish to submit.    
+2. The voter has been confirmed to be eligible to vote.    
+
+### Title: View Election Result       
+
+Actor: Voter & Candidate.       
+
+Scenario:        
+   
+1. Candidate/Voter has put his/her name, age, email id, and phone number to create his/her account.       
+2. Candidate/Voter has put NID so that the admin can verify and accept him/her as a candidate/Voter.     
+   
+Pre-condition:        
+
+1. Candidates/Voters have devices that support internet service.        
+2. Candidates/Voters have an internet connection.        
+3. Candidates/Voters are familiar with web browsing and can interact with websites.        
+4. Candidates/Voters have registered on the system.          
+
+Postcondition:        
+
+1. Successful: Candidate/Voter can see the result successfully.        
+2. Unsuccessful: Due to a server problem candidate/Voter can’t see the result in his/her account. A candidate/Voter may see an error message and the system is asking to try again.       
+
+### Title: User Registration         
+
+Actor: Voter/Candidate         
+
+Scenario:     
+   
+1. Candidate/Voter has put his/her name, age, email id, and phone number to create his/her account.       
+2. Voter can ask questions/read answered by the candidate to clear any issue/confusion.    
+3. Candidate can read/answer questions asked by the voters to clear any issue/confusion.      
+4. Voter/Candidate will be given a hash password by the Election supervisor.         
+5. Candidates/Voters have to fill in the NID/ Voter Identification Number (VIN), password, and hash password areas to log in to the system.              
+6. Voter can choose his/her favorite candidate for voting.         
+
+Exception:    
+
+1. Too many server requests are not controllable for the server.     
+3. Voters/Candidates are giving wrong data, Input error.          
+
+Pre-condition:         
+
+1. Voters/Candidates have devices that support internet service.            
+2. Voters/Candidates have an internet connection.            
+3. Voters/Candidates are familiar with web browsing and can interact with websites.    
+        
+Postcondition:     
+
+1. Successful: The voter/Candidate has registered into the system successfully.            
+2. Unsuccessful: Due to the overloaded server, voters/candidates can’t register into the system. A voter/Candidate may see an error message and the system is asking to try again.    
+
+### Title: Candidate Panel   
 
 Actor: Candidate    
    
@@ -23,7 +147,7 @@ Postcondition:
 1. Successful: Candidate has opened & logged in to his/her account successfully.    
 2. Unsuccessful: Due to a server problem candidate can’t log in to his/her account. A candidate may see an error message and the system is asking to try again.    
 
-#### Title: Online Vote    
+### Title: Online Vote    
 
 Actor: Voter    
 
@@ -51,7 +175,7 @@ Postcondition:
 1. Successful: The voter has logged in to the system successfully.        
 2. Unsuccessful: Due to the overloaded server, voters can’t log in to the system. A voter may see an error message and the system is asking to try again.   
 
-#### Title: Account update   
+### Title: Account update   
 
 Actor: Admin   
    
@@ -91,6 +215,6 @@ Precondition:
 1. Admin has to get notified that the user asking for a new code.   
 2. Admin will generate code through the system and mail the user. Then the user will be able to log in.    
  
-Post condition:    
+Postcondition:    
    
-1. User can not ask for this feature within 72 hours.    
+1. User can not ask for this feature within 72 hours.        
