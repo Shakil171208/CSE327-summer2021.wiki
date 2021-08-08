@@ -1,4 +1,26 @@
 ## Use Case Details
+  
+### Title: Login/Log out       
+
+Actor: Voter, Candidate.       
+
+Scenario:         
+   
+1. Candidate/Voter has put his/her name, age, email id, and phone number to create his/her account.        
+2. Candidate/Voter has put NID/CV so that the admin can verify and accept him/her as a candidate/Voter.      
+   
+Pre-condition:         
+
+1. Candidates/Voters have devices that support internet service.        
+2. Candidates/Voters have an internet connection.        
+3. Candidates/Voters are familiar with web browsing and can interact with websites.           
+4. Candidates/Voters have registered on the system.           
+
+Postcondition:         
+
+1. Successful: Candidate/Voter can open and log in to his/her account successfully.        
+2. Unsuccessful: Due to a server problem candidate/Voter can’t log in to his/her account. A candidate/Voter may see an error message and the system is asking to try again.     
+
 
 ### Title: Voter panel    
 
@@ -146,6 +168,34 @@ Postcondition:
 
 1. Successful: Candidate has opened & logged in to his/her account successfully.    
 2. Unsuccessful: Due to a server problem candidate can’t log in to his/her account. A candidate may see an error message and the system is asking to try again.    
+
+### Title: CV edit        
+
+Actor: Candidate        
+
+Scenario:    
+   
+1. Candidate has put his/her name, age, email id, and phone number to create his/her account.       
+2. Candidates can go to their user profile.      
+ 3. Candidate can edit his/her CV using the free editing template.       
+5. Candidate can click the save and return option to save the changes and return to his/her profile.                  
+
+Exception:     
+
+1. Too many server requests are not controllable for the server.      
+3. Candidates are giving wrong data, Input error.          
+
+Pre-condition:         
+
+1. Candidates have devices that support internet service.             
+2. Candidates have an internet connection.             
+3. Candidates are familiar with web browsing and can interact with websites.
+             
+Postcondition:           
+
+1. Successful: The Candidate has registered into the system successfully.             
+2. Unsuccessful: Due to the overloaded server, a candidate can’t register into the system. A Candidate may see an error message and the system is asking to try again.     
+    
 
 ### Title: Online Vote    
 
