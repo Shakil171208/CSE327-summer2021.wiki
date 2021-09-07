@@ -1,95 +1,53 @@
-# Coding Standard: HTML, CSS, JavaScript      
-### Naming Conventions:        
-### Variable Name:    
-**HTML**       
-HTML allows mixing uppercase and lowercase letters in element names. However, it is recommended to use lowercase element names as lowercase looks cleaner
-and easier to write.        
+# Coding Standard: PHP    
 
-**Example:**       
-<.body>           
-<.p>This is a paragraph.<./p>            
-<./body>        
-       
-**Note: "<." is used in the above code is intentional as otherwise, only the output of the code was showing in the wiki.**        
+# Closing PHP tag:    
+ 
+Files containing omit PHP code should always omit the closing PHP tag (?>). This prevents many of the elusive white screens of death.     
+# File naming conventions:     
+ 
+All file names must be all lower case. No exceptions.    
+Example: login.php    
+catagories.php    
+home.php    
+    
+# Class Name:    
+Class name should use underscores to separate words, and each word in the class should begin with a capital letter.    
+**Example:**     
+Class Voter_master{    
+}    
         
-**JavaScript**       
-JavaScript is a case-sensitive language. This means that the language keywords, variables, function names must always be typed using camelCase convention. Global variables are written in UPPERCASE and Constants (like PI) written in UPPERCASE.        
-    
-**Example**        
+# Method Name:    
 
-<.!DOCTYPE html>                
-<.html>               
-   <.body>               
-      <.h3>My favorite car<./h3>                   
-      <.p id="demo"><./p>            
-      <.script>               
-      var carName = "Volvo";                
-      document.getElementById("demo").innerHTML = carName;                
-      <./script>                 
-   <./body>                     
-<./html>       
-              
-**Note: "<." is used in the above code is intentional as otherwise, only the output of the code was showing in the wiki.**        
-       
-### Method Name:           
- In JavaScript functions themselves are objects, so, in that context, a method is actually an object reference to a function and they should be writtin in camelCase convention.        
+Like class names, method name should use underscores to separate words. Method names should be all lower case.    
+**Example:**     
+class voter_master    
+{    
+	Public function get_data($name,$data)    
+{//some code here     
+}    
+}     
+# Variables Name:    
 
-**Example:**       
-       
-function myFunction() {                   
-  let carName = "Volvo";                
-  // code here CAN use carName                 
-}             
+Variables names should be concise and contain only lower case letters and underscores. Loop iterators should be short, preferable to a single character.     
+**Example:**    
+$first_name    
+$last_name    
+For($i=0;$max;$i++)     
+# Names Control structures:     
 
-### Module and Package Names:            
-A package in JavaScript (i.e. Node.js) contains all the files you need for a Module and Modules are JavaScript libraries you can include in your project. 
-Both of them should be written using the camelCase convention.             
-    
-**Example:**         
-   
-Export:              
-//lib.mjs          
-export const repeat = (string) => '${string} ${string}';       
-export function shout(string) {         
-  return '${string.toUpperCase()}!';        
-}        
+The structure keywords such as if, for, while, switch should be followed by a space as should parameter/argument list and values. Braces should be placed on a new line, and break should have the same tab as its case.     
+ **Example:** for($i = 0; $i < $max;$i++)     
+{     
+//loop here     
+}     
+# Indentation:     
 
-Import:       
-//main.mjs             
-import {repeat, shout} from './lib.mjs';           
-repeat('hello');              
-  
-Package:                
-var uc = require('upper-case'); //Include the "upper-case" package in the module.           
+* Use 4 spaces per indentation level.       
+* Opening "{" brackets should be on the same line as the function/loop/conditional header, and the corresponding closing "}" brackets should be on their 
+  own line and indented to align with the indentation of the line that has the corresponding opening "{".      
+* Separate method definition inside the class by one line.      
+* Maximum length of the line should be less than 80 characters.     
+* Place a blank line between the end of each PHP function and the start of the next function's function comment. There should not be more than one blank 
+  line in a row.           
+* Place a space between operators, assignments (“=”), and operands.        
 
-# Class Name:           
-JavaScript Classes are templates for JavaScript Objects. It should be written in camelCase convention.            
-
-**Example:**            
-class ClassName {            
-  constructor() { ... }             
-  method_1() { ... }            
-  method_2() { ... }                 
-}        
-// let myCar = new Car("Ford", 2021);               
-
-# Exception Names:            
-In JavaScript, 6 types of exception name errors can be found, ex: RangeError, SyntaxError, etc, and should be written in camelCase convention.             
-
-**Example:**        
-   
-try {            
-  adddlert("Welcome guest!");             
-}            
-catch(err) {            
-  document.getElementById("demo").innerHTML = err.name;             
-}            
-
-# Indentation:           
-Always use 2 spaces per indentation level.           
-
-**Example:**        
-    
-function toCelsius(fahrenheit) {           
-  return (5 / 9) * (fahrenheit - 32);            
-}             
