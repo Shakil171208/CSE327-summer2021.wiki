@@ -82,7 +82,7 @@ public class VotingIntegrationSteps {
 # Running time problems       
 When we have running our code we have to face a lot of problems. In fact, we didn’t add all the features that we add included before to our diagram. During the pulling and pushing time VS code to GitHub, we didn’t commit the file. The file didn’t push in a GitHub according. So we google the problem and find the solution. Through the solution we created a new terminal and add a given link that is provided in the solution. Thus we push the file to GitHub.     
 
-Usages:     
+# Usages:     
 we can write tests using PHPUnit that exercise PHP’s array operations. The example introduces the basic conventions and steps for writing tests with PHPUnit:     
 
 1. The tests for a class **Class** go into a class **ClassTest**.     
