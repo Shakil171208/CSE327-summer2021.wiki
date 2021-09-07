@@ -2,6 +2,12 @@
 
 This outlines the performance and evaluation of the app view: first with the program details of the program and then proceed to provide the highest view of the program and then wrap up the steps and requirements for the application.      
 
+# Test fixture         
+A test fixture is a representation of the steps required to conduct one or more tests, as well as any cleanup procedures. This could entail building temporary or proxy databases, directories, or initiating a server process, for example.     
+     
+# Test case    
+
+The specific unit of testing is known as a test case. It looks for a particular response to a specific set of inputs. Test Case is a foundation class provided by unit tests that may be used to generate new test cases.          
 
 # Test suite      
 Test suit is a collection of test cases, test suits, or both. It is used to combine tests that should be performed together.      
