@@ -1,2 +1,2 @@
 Schema Diagram:   
-![Schema Diagram](https://scontent.fjsr8-1.fna.fbcdn.net/v/t1.15752-9/229164024_1553387108358633_7683876023494558617_n.png?_nc_cat=109&ccb=1-4&_nc_sid=ae9488&_nc_eui2=AeEYh_nw3gY3b4Dj36Rp3Y2_z_Psr3fzk0nP8-yvd_OTSbvewSbsGyT4chzzp_JZHTp9T3s5MwNOq4MXoqUqHvN8&_nc_ohc=eQc9ZN0E_RoAX-pgOor&_nc_ht=scontent.fjsr8-1.fna&oh=fb07c5c97b8f87359b521c7438889cca&oe=6137647F)    
+![Schema Diagram](https://github.com/Shakil171208/CSE327-summer2021/blob/main/wiki_images/dschema.png?raw=true)    
